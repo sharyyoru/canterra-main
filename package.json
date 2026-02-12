@@ -1,0 +1,37 @@
+{
+    "name": "canterra-platform",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview",
+        "sanity": "cd sanity && sanity dev",
+        "sanity:build": "cd sanity && sanity build",
+        "sanity:deploy": "cd sanity && sanity deploy"
+    },
+    "devDependencies": {
+        "@tailwindcss/forms": "^0.5.10",
+        "@tailwindcss/typography": "^0.5.19",
+        "@vitejs/plugin-vue": "^5.0.0",
+        "autoprefixer": "^10.4.18",
+        "axios": "^1.6.7",
+        "laravel-vite-plugin": "^1.0.0",
+        "postcss": "^8.4.35",
+        "tailwindcss": "^3.4.1",
+        "vite": "^5.1.0"
+    },
+    "dependencies": {
+        "@headlessui/vue": "^1.7.17",
+        "@heroicons/vue": "^2.1.1",
+        "@inertiajs/vue3": "^1.0.14",
+        "@sanity/client": "^6.12.3",
+        "@sanity/image-url": "^1.0.2",
+        "@supabase/supabase-js": "^2.39.3",
+        "@vueuse/core": "^10.7.2",
+        "leaflet": "^1.9.4",
+        "swiper": "^11.0.5",
+        "vue": "^3.4.15",
+        "vue-router": "^4.2.5"
+    }
+}
